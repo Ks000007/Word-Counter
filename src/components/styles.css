@@ -1,0 +1,7 @@
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.input-box {
+  width: 50%;
+  min-height: 200px;
+}
